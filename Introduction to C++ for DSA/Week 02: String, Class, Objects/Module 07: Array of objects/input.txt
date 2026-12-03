@@ -1,0 +1,7 @@
+6
+Birat 19 280
+Dhoni 10 280
+Sakibul 13 300
+Rahat 1 50
+Monir 3 50
+Montasir 5 390

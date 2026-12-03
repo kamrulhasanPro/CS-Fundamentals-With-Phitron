@@ -1,0 +1,6 @@
+ Monir 3 50
+ Rahat 1 50
+ Birat 19 280
+ Dhoni 10 280
+ Sakibul 13 300
+ Montasir 5 390
