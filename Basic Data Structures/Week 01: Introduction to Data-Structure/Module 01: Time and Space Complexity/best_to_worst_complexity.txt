@@ -1,0 +1,10 @@
+N = 100
+
+Name            Oparation Formula       Oparation Count     Ranking
+------------------------------------------------------------------------
+Constant:       O(1)                    1                   1
+Linear:         O(N)                    100                 4
+Logarithmic:    O(logN)                 7                   2
+Square Root:    O(sqrt(N))              10                  3
+Quadratic:      O(N*N)                  10000               6
+Linearithmic:   O(NlogN)                1000                5
